@@ -1,13 +1,13 @@
 # 신입 개발자 CS 면접 대비 스터디 👨🏻‍💻👩🏻‍💻 🔥
 
 [![Since](https://img.shields.io/badge/since-2023.01.02-333333.svg?style=flat-square)](https://github.com/Fancy96/2023-CS-Study)
-[![author](https://img.shields.io/badge/author-ParkJungYoon-00A98F.svg?style=flat-square)](https://github.com/ParkJungYoon)
 [![LICENSE](https://img.shields.io/dub/l/vibe-d.svg?style=flat-square)](https://github.com/Fancy96/2023-CS-Study/blob/main/LICENSE.md/)
 
 
 CS 스터디 시작(2023.01.02 ~ ) | 📚 [학습 로그](https://github.com/Fancy96/CS_Study/issues)
 
 > 면접대비 CS와 관련된 지식을 정리한 레포입니다.
+>
 > 이 레포를 통해 기술 면접을 준비하는 모든 분들이 도움이 되시길 진심으로 바랍니다.
 
 
