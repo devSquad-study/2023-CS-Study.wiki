@@ -1,6 +1,6 @@
 ## 📄 Contents and log
 
-### 1. [네트워크](Network/README.md)
+### 1. [네트워크](https://github.com/Fancy96/2023-CS-Study/tree/main/Network#readme)
 
 *   [네트워크 시작](https://github.com/Fancy96/CS_Study/issues/2)
 
@@ -9,7 +9,7 @@
 *   2023-01-17 (화) : [네트워크-3 (모의면접)](https://github.com/Fancy96/CS_Study/issues/21)
 *   [회고 (Retrospection)](https://github.com/Fancy96/CS_Study/issues/22)
 
-### 2. [운영체제](OS/README.md)
+### 2. [운영체제](https://github.com/Fancy96/2023-CS-Study/tree/main/OS#readme)
 
 *   [운영체제 시작](https://github.com/Fancy96/CS_Study/issues/23)
 
@@ -18,7 +18,7 @@
 *   2023-02-07 (화) : [운영체제-3 (모의면접)](https://github.com/Fancy96/2023-CS-Study/issues/42)
 *   [회고 (Retrospection)](https://github.com/Fancy96/2023-CS-Study/issues/50)
 
-### 3. [데이터베이스](DB/README.md)
+### 3. [데이터베이스](https://github.com/Fancy96/2023-CS-Study/tree/main/DB#readme)
 
 *   [데이터베이스 시작](https://github.com/Fancy96/2023-CS-Study/issues/48)
 
@@ -27,7 +27,7 @@
 *   2023-02-28 (화) : [데이터베이스-3 (모의면접)](https://github.com/Fancy96/2023-CS-Study/issues/82)
 *   [회고 (Retrospection)](https://github.com/Fancy96/2023-CS-Study/issues/93)
 
-### 4. [자료구조&알고리즘](Algorithm/README.md)
+### 4. [자료구조&알고리즘](https://github.com/Fancy96/2023-CS-Study/tree/main/Algorithm#readme)
 
 *   [자료구조&알고리즘 시작](https://github.com/Fancy96/2023-CS-Study/issues/94)
 
