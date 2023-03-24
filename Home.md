@@ -30,7 +30,7 @@ CS 스터디 시작(2023.01.02 ~ ) | 📚 [학습 로그](https://github.com/Fan
 * 공부한 내용을 설명하여 죽은 지식이 아닌 **살아있는 지식**으로 바꾸고자 한다.
 
 
-## 팀원 소개
+## 멤버 소개
 
 |[![](https://github.com/Fancy96.png?width=200px)](https://github.com/Fancy96)|[![](https://github.com/baekeunsun.png?width=200px)](https://github.com/baekeunsun) |[![](https://github.com/ParkJungYoon.png?width=200px)](https://github.com/ParkJungYoon) | [![](https://github.com/namtndus.png?width=200px)](https://github.com/namtndus)|[![](https://github.com/BHC-Chicken.png?width=200px)](https://github.com/BHC-Chicken)|[![](https://github.com/sanghyuk2.png?width=200px)](https://github.com/sanghyuk2) |[![](https://github.com/jthugg.png?width=200px)](https://github.com/jthugg)|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
