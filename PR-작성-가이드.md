@@ -28,6 +28,8 @@
 
 *
 
+* Closes #{Issues번호}
+
 ## Reference
 
 *
