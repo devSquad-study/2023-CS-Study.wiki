@@ -9,7 +9,9 @@
 5. PR 작성은 **작성자**와 **주제명**을 포함시켜 넣는다.
     -  예) `[팬시] SOP와 CORS`
 
-## 본문
+---
+
+## Check
 
 ```markdown
 * [ ] 👀 파일명 형식에 맞게 작성하였는가?
@@ -21,3 +23,11 @@
 * [ ] 🔖 라벨은 등록했는가? ex. `algorithm`, `database`, `readme`
 
 ```
+
+## Contents
+
+*
+
+## Reference
+
+*
