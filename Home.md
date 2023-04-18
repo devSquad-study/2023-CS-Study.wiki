@@ -3,6 +3,8 @@
 [![Since](https://img.shields.io/badge/since-2023.01.02-333333.svg?style=flat-square)](https://github.com/Fancy96/2023-CS-Study)
 [![LICENSE](https://img.shields.io/dub/l/vibe-d.svg?style=flat-square)](https://github.com/Fancy96/2023-CS-Study/blob/main/LICENSE.md/)
 
+![developer_interview 001](https://user-images.githubusercontent.com/83820185/232805977-0afe51d6-5b1b-4cfb-ab15-0c7fb2e06073.jpeg)
+
 
 CS 스터디 시작(2023.01.02 ~ ) | 📚 [학습 로그](https://github.com/Fancy96/CS_Study/issues)
 
