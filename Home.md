@@ -6,7 +6,7 @@
 ![developer_interview 001](https://user-images.githubusercontent.com/83820185/232805977-0afe51d6-5b1b-4cfb-ab15-0c7fb2e06073.jpeg)
 
 
-CS 스터디 시작(2023.01.02 ~ ) | 📚 [학습 로그](https://github.com/Fancy96/CS_Study/issues)
+CS 스터디 시작(2023.01.02 ~ ) | 🗓️ [학습 로그](https://github.com/Fancy96/CS_Study/issues)
 
 > 면접대비 CS와 관련된 지식을 정리한 레포입니다.
 >
