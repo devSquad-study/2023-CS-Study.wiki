@@ -10,6 +10,14 @@
 * [자료구조&알고리즘](https://github.com/Fancy96/2023-CS-Study/tree/main/Algorithm#readme)
 * [자바](https://github.com/Fancy96/2023-CS-Study/tree/main/java#readme)
 
+## Expected question
+
+* [자료구조 & 알고리즘](https://github.com/Fancy96/2023-CS-Study/blob/main/Interview/algorithm_expected_question.md)
+* [운영체제](https://github.com/Fancy96/2023-CS-Study/blob/main/Interview/os_expected_question.md)
+* [네트워크](https://github.com/Fancy96/2023-CS-Study/blob/main/Interview/network_expected_question.md)
+* [데이터베이스](https://github.com/Fancy96/2023-CS-Study/blob/main/Interview/db_expected_question.md)
+* [자바](https://github.com/Fancy96/2023-CS-Study/blob/main/Interview/java_expected_question.md)
+
 ## 팀 컨벤션
 
 * [스터디 진행 방법](https://github.com/Fancy96/2023-CS-Study/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EC%A7%84%ED%96%89-%EB%B0%A9%EB%B2%95)
