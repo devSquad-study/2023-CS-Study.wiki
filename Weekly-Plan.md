@@ -36,7 +36,7 @@
 
 * [[5장 자료구조 - 2] 모의 면접](https://github.com/Fancy96/2023-CS-Study/issues/105)
 
-### [모의 면접]
+### 모의 면접
 
 * [[인성, 기술] 모의 면접](https://github.com/Fancy96/2023-CS-Study/issues/108)
 
@@ -47,6 +47,8 @@
 * [[23년 4월 2주차] 모의 면접 + Java 공부](https://github.com/Fancy96/2023-CS-Study/issues/128)
 
 * [[23년 4월 3주차] 모의 면접](https://github.com/Fancy96/2023-CS-Study/issues/132)
+
+## Java
 
 * [[23년 4월 4주차] Java 공부](https://github.com/Fancy96/2023-CS-Study/issues/134)
 
