@@ -2,7 +2,17 @@
 
 * [스터디 멤버 소개](https://github.com/Fancy96/2023-CS-Study/wiki#멤버-소개)
 
-## [Contents and log](https://github.com/Fancy96/2023-CS-Study/wiki/Contents-and-log)
+## [Contents](https://github.com/Fancy96/2023-CS-Study/wiki/Contents)
+
+* [네트워크](https://github.com/Fancy96/2023-CS-Study/tree/main/Network#readme)
+
+* [운영체제](https://github.com/Fancy96/2023-CS-Study/tree/main/OS#readme)
+
+* [데이터베이스](https://github.com/Fancy96/2023-CS-Study/tree/main/DB#readme)
+
+* [자료구조&알고리즘](https://github.com/Fancy96/2023-CS-Study/tree/main/Algorithm#readme)
+
+* [자바](https://github.com/Fancy96/2023-CS-Study/tree/main/java#readme)
 
 ## 팀 컨벤션
 
@@ -17,3 +27,5 @@
 * [PR 작성 가이드](https://github.com/Fancy96/2023-CS-Study/wiki/PR-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ## [Weekly Plan](https://github.com/Fancy96/2023-CS-Study/wiki/Weekly-Plan)
+
+* []()
