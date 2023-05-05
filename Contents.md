@@ -8,4 +8,4 @@
 
 4. [자료구조&알고리즘](https://github.com/Fancy96/2023-CS-Study/tree/main/Algorithm#readme)
 
-5. [자바](https://github.com/Fancy96/2023-CS-Study/tree/main/java)
+5. [자바](https://github.com/Fancy96/2023-CS-Study/tree/main/java#readme)
