@@ -1,4 +1,4 @@
-## CS 스터디 Weekly Plan
+## Weekly Plan
 
 ### [네트워크](https://github.com/Fancy96/2023-CS-Study/issues/2)
 
