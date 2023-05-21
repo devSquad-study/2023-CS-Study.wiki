@@ -70,4 +70,5 @@ Java
 
 Spring
 
-* [[Spring] SpringMVC 시작](https://github.com/devFancy/2023-CS-Study/issues/163)
+* [[Spring] 스프링 MVC 시작](https://github.com/devFancy/2023-CS-Study/issues/163)
+* [[23년 5월 5주차] 스프링 MVC 섹션1~3 내용 학습](https://github.com/devFancy/2023-CS-Study/issues/164)
