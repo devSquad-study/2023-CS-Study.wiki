@@ -20,6 +20,7 @@
 
 ## 팀 컨벤션
 
+* [[스터디 방향 회의] 스터디 계획 세우기](https://github.com/devSquad-study/2023-CS-Study/issues/1)
 * [스터디 진행 방법](https://github.com/Fancy96/2023-CS-Study/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EC%A7%84%ED%96%89-%EB%B0%A9%EB%B2%95)
 * [출결 사항](https://github.com/Fancy96/2023-CS-Study/wiki/%EC%B6%9C%EA%B2%B0-%EC%82%AC%ED%95%AD)
 * [Branch 작성 가이드](https://github.com/Fancy96/2023-CS-Study/wiki/Branch-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
@@ -56,6 +57,7 @@
 
 모의 면접
 
+* [[모의 면접] 면접 기준 설정](https://github.com/devSquad-study/2023-CS-Study/issues/92)
 * [[23년 3월 2주차] 인성, 기술 모의 면접](https://github.com/Fancy96/2023-CS-Study/issues/108)
 * [[23년 3월 4주차] 모의 면접 + 보충 학습](https://github.com/Fancy96/2023-CS-Study/issues/110)
 * [[23년 3월 5주차] 모의 면접 + Java 공부](https://github.com/Fancy96/2023-CS-Study/issues/121)
@@ -68,9 +70,8 @@ Java
 * [[23년 5월 1주차] Java 공부](https://github.com/Fancy96/2023-CS-Study/issues/143)
 * [[23년 5월 4주차] Java 공부](https://github.com/Fancy96/2023-CS-Study/issues/154)
 
-Spring
+[Spring](https://github.com/devSquad-study/2023-CS-Study/issues/163)
 
-* [[Spring] 스프링 MVC 시작](https://github.com/devFancy/2023-CS-Study/issues/163)
-* [[Spring - 1] 스프링 MVC 섹션1~3 내용 학습](https://github.com/devFancy/2023-CS-Study/issues/164)
+* [[Spring] 스프링 MVC 섹션1~3 내용 학습](https://github.com/devFancy/2023-CS-Study/issues/164)
 * [[23년 6월 1주차] Spring 공부](https://github.com/devSquad-study/2023-CS-Study/issues/170)
 * [[23년 6월 2주차] Spring 공부](https://github.com/devSquad-study/2023-CS-Study/issues/179)
