@@ -55,7 +55,7 @@
 * [[23년 3월 2주차] 자료구조 5.1 ~ 5.3 공부](https://github.com/Fancy96/2023-CS-Study/issues/95)
 * [[23년 3월 3주차] 자료구조 모의 면접](https://github.com/Fancy96/2023-CS-Study/issues/105)
 
-모의 면접
+모의면접 ver1.0
 
 * [[모의 면접] 면접 기준 설정](https://github.com/devSquad-study/2023-CS-Study/issues/92)
 * [[23년 3월 2주차] 인성, 기술 모의 면접](https://github.com/Fancy96/2023-CS-Study/issues/108)
@@ -75,3 +75,11 @@ Java
 * [[Spring] 스프링 MVC 섹션1~3 내용 학습](https://github.com/devFancy/2023-CS-Study/issues/164)
 * [[23년 6월 1주차] Spring 공부](https://github.com/devSquad-study/2023-CS-Study/issues/170)
 * [[23년 6월 2주차] Spring 공부](https://github.com/devSquad-study/2023-CS-Study/issues/179)
+
+JPA
+
+* [[23년 6월 4주차] JPA 공부](https://github.com/devSquad-study/2023-CS-Study/issues/188)
+
+Review & 모의면접 ver2.0
+
+* [[23년 7월 1주차] 네트워크 복습](https://github.com/devSquad-study/2023-CS-Study/issues/196)
