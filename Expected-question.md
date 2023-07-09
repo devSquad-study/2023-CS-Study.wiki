@@ -5,3 +5,5 @@
 * [네트워크](https://github.com/Fancy96/2023-CS-Study/blob/main/Interview/network_expected_question.md)
 * [데이터베이스](https://github.com/Fancy96/2023-CS-Study/blob/main/Interview/db_expected_question.md)
 * [자바](https://github.com/Fancy96/2023-CS-Study/blob/main/Interview/java_expected_question.md)
+* [스프링](https://github.com/devSquad-study/2023-CS-Study/tree/main/spring_expected_question.md)
+* [JPA](https://github.com/devSquad-study/2023-CS-Study/tree/main/jpa_expected_question.md)
