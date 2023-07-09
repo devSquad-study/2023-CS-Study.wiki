@@ -1,4 +1,4 @@
-# Contents
+# 스터디 목차
 
 1. [네트워크](https://github.com/devSquad-study/2023-CS-Study/tree/main/Network#readme)
 2. [운영체제](https://github.com/devSquad-study/2023-CS-Study/tree/main/OS#readme)
