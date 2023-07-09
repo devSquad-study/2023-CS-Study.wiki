@@ -1,5 +1,7 @@
 # Weekly Plan
 
+> **주간 계획**에 대한 세부적인 내용들은 [Issues](https://github.com/devSquad-study/2023-CS-Study/issues)에 가보면 확인하실 수 있습니다.
+
 ## [네트워크](https://github.com/devSquad-study/2023-CS-Study/issues/2)
 * [[23년 1월 1주차] 네트워크 2.1 ~ 2.2 공부](https://github.com/devSquad-study/2023-CS-Study/issues/3)
 * [[23년 1월 2주차] 네트워크 2.3 ~ 2.5 공부](https://github.com/devSquad-study/2023-CS-Study/issues/14)
